@@ -1,4 +1,4 @@
-# Detector de noticias falsas (Práctica 1, versión con la API gratuita de Groq)
+# Detector de noticias falsas (Práctica 1, versión con la API gratuita de Groq) 
 
 Página web que analiza el texto de una noticia con un modelo de inteligencia artificial
 (**Llama 3.3 70B** a través de la **API gratuita de Groq**) y la clasifica como
