@@ -1,0 +1,12 @@
+{
+  "name": "verinoticia",
+  "version": "2.0.0",
+  "description": "Detector de noticias con la API gratuita de Groq (Práctica 1)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/pruebas.js"
+  },
+  "engines": { "node": ">=18" }
+}
